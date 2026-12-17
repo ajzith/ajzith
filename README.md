@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Integrated MCA student · Full-stack & Android developer · Aspiring Cloud Architect</b><br>
-  I build practical software for real problems, from exam hall seating to water quality analysis.
+                    I build practical software for real problems, 
 </p>
 
 <p align="center">
@@ -47,16 +47,6 @@ Reads parameters from Kerala Water Authority report images using OCR, then produ
 ## 🌱 Currently Exploring
 
 **Cloud computing** · **Networking** · **AI & machine learning** · **Full-stack development** · **Open source**
-
-## 📊 GitHub Activity
-
-<p align="center">
-  <img src="./profile/stats.svg" alt="Ajit’s GitHub statistics">
-  <img src="./profile/top-langs.svg" alt="Ajit’s most used languages">
-</p>
-<p align="center">
-  <img src="./profile/streak.svg" alt="Ajit’s contribution streak">
-</p>
 
 ## 🏅 Badges
 
