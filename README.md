@@ -18,6 +18,7 @@
 - ☁️ Working towards a career as a **Cloud Architect**
 - 🔭 Interested in software development, cloud computing, AI and machine learning
 - 🔐 Background in computer networks, cryptography and cyber security
+- 🤝 Connect with me @sajitguru@gmail.com
 
 ## 🛠️ Tech Stack
 
