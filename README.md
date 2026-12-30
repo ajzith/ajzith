@@ -24,11 +24,17 @@
 **Languages**<br>
 <img src="https://skillicons.dev/icons?i=java,py,c,cs,php,js" alt="Java, Python, C, C#, PHP, JavaScript">
 
-**Web & Databases**<br>
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,mysql,sqlite" alt="HTML, CSS, Bootstrap, MySQL, SQLite">
+**Frontend**<br>
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,react,nextjs" alt="HTML, CSS, Bootstrap, React, Next.js">
 
-**Tools**<br>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio" alt="Git, GitHub, VS Code, Android Studio">
+**Backend**<br>
+<img src="https://skillicons.dev/icons?i=nodejs,express,php" alt="Node.js, Express.js, PHP">
+
+**Databases**<br>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite" alt="MongoDB, MySQL, SQLite">
+
+**Tools & Development**<br>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,postman" alt="Git, GitHub, VS Code, Android Studio, Postman">
 
 ## 🚀 Featured Projects
 
