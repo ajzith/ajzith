@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I’m Ajit Guru S</h1>
+<h1 align="center">I’m Ajit Guru S</h1>
 
 <p align="center">
   <b>Integrated MCA student · Full-stack & Android developer · Aspiring Cloud Architect</b><br>
